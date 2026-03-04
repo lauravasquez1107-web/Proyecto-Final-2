@@ -1,8 +1,8 @@
-import GestorMisiones from "./components/GestorMisiones";
+import Pokedex from "./components/Pokedex";
 function App() {
   return (
     <div>
-      <GestorMisiones />
+      <Pokedex />
     </div>
   );
 }
